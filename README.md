@@ -42,10 +42,6 @@ Areas I'm interested in learning more about and exploring:
 
 Outside of software engineering, I enjoy exploring a variety of interests. Some of the things I'm passionate about:
 
-### 🌎 Beyond Technology
-
-Outside of software engineering, I enjoy exploring a variety of interests. Some of the things I'm passionate about:
-
 <table>
   <tr>
     <td align="center" width="50%">
@@ -85,8 +81,12 @@ Outside of software engineering, I enjoy exploring a variety of interests. Some 
 
 ### 🤝 Connect With Me
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/david-kabongo/)
-
-
-
-
+<p align="left">
+  <a href="https://www.linkedin.com/in/david-kabongo/" target="_blank">
+    <img src="https://img.icons8.com/color/48/linkedin.png" width="32" height="32" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://x.com/davidkabongo_" target="_blank">
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="32" height="32" alt="X" />
+  </a>
+</p>
