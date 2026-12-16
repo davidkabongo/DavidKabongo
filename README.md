@@ -64,7 +64,7 @@ Outside of software engineering, I enjoy exploring a variety of interests. Some 
     <td align="center" width="50%">
       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjeE_ZXI94iydyIg18BrSzvMNrKFaKm-tqq_fPQpqdKA&s=10" width="180" height="180" style="object-fit: cover;" alt="Books"/>
       <br/>
-      <b>Books &amp; Reading</b>
+      <b>Reading</b>
     </td>
   </tr>
 </table>
