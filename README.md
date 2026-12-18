@@ -73,11 +73,7 @@ Outside of software engineering, I enjoy exploring a variety of interests. Some 
 
 ### 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=davidkabongo&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;rank_icon=github" height="165" alt="David's GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidkabongo&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" height="165" alt="Most used programming languages"/>
-</p>
-
+![](./profile-3d-contrib/profile-night-green.svg)
 ---
 
 ### 🤝 Connect With Me
