@@ -12,7 +12,7 @@ I'm always looking to expand my knowledge, experiment with new ideas, and explor
 
 **Languages**
 
-[![My Skills](https://skillicons.dev/icons?i=java,py,js,ts,c,cpp,&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,py,js,ts,swift,c,cpp,&theme=dark)](https://skillicons.dev)
 
 **Frontend**
 
